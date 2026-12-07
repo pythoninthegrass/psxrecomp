@@ -178,11 +178,14 @@ is not limited to:
 - Game ROMs, ISOs, BIN/CUE files, or disc images
 - Extracted game assets — music, sound, textures, models, video, fonts, artwork
 - Proprietary SDK files
-- Decompiled copyrighted game source
+- Verbatim decompiler output committed in place of recompiled or authored source
 
-Small factual references — addresses, symbols, hashes, structure descriptions,
-compatibility notes — are acceptable when used for tooling, debugging, or
-documentation. The local artifacts above are gitignored in every repo for exactly
+The line is binary content versus descriptive fact, not origin. Factual references
+are acceptable, and this project depends on them: addresses, symbols and function
+names, enum and field meanings, struct and table layouts, offsets, lengths, hashes,
+encodings, decompiler output quoted as evidence in documentation, and compatibility
+notes. A byte-for-byte copy of a disc asset is out; a measurement of that asset's
+container is in. The local artifacts above are gitignored in every repo for exactly
 this reason (copyright + size); keep them out of commits.
 
 ## Adding a new game
